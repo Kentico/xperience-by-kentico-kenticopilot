@@ -2,13 +2,14 @@
 
 Keep an Xperience by Kentico solution current and move changes between environments in a controlled way.
 
-The skills in this plugin cover project lifecycle management such as applying [Xperience updates](https://docs.kentico.com/x/DwKQC) and the [Continuous Deployment](https://docs.kentico.com/x/YgaiCQ) side of a [CI/CD](https://docs.kentico.com/x/YAaiCQ) setup.
+The skills in this plugin cover project lifecycle management such as applying [Xperience updates](https://docs.kentico.com/x/DwKQC), acting on [security advisories](https://docs.kentico.com/changelog/security-advisories), and the [Continuous Deployment](https://docs.kentico.com/x/YgaiCQ) side of a [CI/CD](https://docs.kentico.com/x/YAaiCQ) setup.
 
 ## Choose a skill
 
 | Skill | Use it to |
 |---|---|
 | `update-xperience` | Update an Xperience project to a target version, or to the latest release |
+| `security-advisory-review` | Review a project against the security advisories in its update path, and get a guide of the actions to take, each linked to the documentation |
 | `cd-repository-configure` | Build a `repository.config` scoped to the changes you deploy, then export and verify the deployment content |
 
 For enabling the repositories themselves, and for the full filtering reference, see [Configure CI/CD repositories](https://docs.kentico.com/x/ygAcCQ).
@@ -21,6 +22,7 @@ For enabling the repositories themselves, and for the full filtering reference, 
 - An Xperience by Kentico project
 - An AI coding assistant with this plugin installed
 - The [Documentation MCP server](https://docs.kentico.com/x/mcp_server_xp), configured as described in [MCP setup](./MCP-setup.md)
+- Optional for `security-advisory-review`: the [Management MCP server](https://docs.kentico.com/x/configure_management_mcp_xp) with the application running, so the review can include the Event log
 
 ## Install
 
@@ -55,6 +57,18 @@ Pass the version when you need a known target, such as the version another envir
 ```text
 /update-xperience 31.2.0
 ```
+
+### Review security advisories for an update
+
+The skill is read-only. It compares your project with every security advisory between its current version and the target, then writes a guide of required, conditional, and recommended actions. Each action links to the documentation page that explains it, and the guide is ordered so you don't lock yourself out of the administration.
+
+```text
+/security-advisory-review 31.11.0
+```
+
+Run it before an update to plan the work, or after one to check what is left. The guide lists your instance's security gaps, so the agent saves it outside source control. Don't commit it.
+
+The review never reads secret values. It checks only whether configuration keys exist, and it summarizes the Event log without copying IP addresses or user names.
 
 ### Configure a scoped deployment
 

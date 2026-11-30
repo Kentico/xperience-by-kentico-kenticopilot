@@ -20,7 +20,7 @@ This repository contains several plugins, each addressing a specific product are
 | [`kentico-web-development`](./plugins/kentico-web-development/README.md) | Preparing a project for agentic development, modeling content, building Page Builder components, retrieving content, and checking an implementation against a design |
 | [`kentico-digital-experience`](./plugins/kentico-digital-experience/README.md) | Extending digital experience features for Xperience by Kentico |
 | [`kentico-kx13-migration`](./plugins/kentico-kx13-migration/README.md) | Auditing and migrating a Kentico Xperience 13 project, including content and live-site code |
-| [`kentico-project-lifecycle`](./plugins/kentico-project-lifecycle/README.md) | Updating an Xperience project and configuring scoped Continuous Deployment Repository content |
+| [`kentico-project-lifecycle`](./plugins/kentico-project-lifecycle/README.md) | Updating an Xperience project, reviewing the security advisories in its update path, and configuring scoped Continuous Deployment Repository content |
 
 ## Requirements
 

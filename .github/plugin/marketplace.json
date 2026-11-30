@@ -2,7 +2,7 @@
   "name": "xperience-by-kentico-kenticopilot",
   "metadata": {
     "description": "Agent plugins that teach AI coding assistants how to build, migrate, and maintain Xperience by Kentico projects",
-    "version": "2.0.3",
+    "version": "2.0.4",
     "pluginRoot": "./plugins"
   },
   "owner": {
@@ -52,15 +52,15 @@
     {
       "name": "kentico-project-lifecycle",
       "source": "./kentico-project-lifecycle",
-      "description": "Manage Xperience by Kentico project lifecycle. Update Xperience projects to a target version and generate deployment-scoped CI/CD repository.config filters from selected pull requests or commits",
-      "version": "1.0.0",
+      "description": "Manage Xperience by Kentico project lifecycle. Update Xperience projects to a target version, review security advisories to plan the actions an update requires, and generate deployment-scoped CI/CD repository.config filters from selected pull requests or commits",
+      "version": "1.1.0",
       "author": {
         "name": "Kentico"
       },
       "homepage": "https://github.com/Kentico/xperience-by-kentico-kenticopilot/tree/main/plugins/kentico-project-lifecycle",
       "repository": "https://github.com/Kentico/xperience-by-kentico-kenticopilot",
       "license": "MIT",
-      "keywords": ["kentico", "xperience", "ci/cd", "continuous-deployment", "deployment", "update", "repository-config", "project-lifecycle", "cms"]
+      "keywords": ["kentico", "xperience", "ci/cd", "continuous-deployment", "deployment", "update", "security", "security-advisory", "repository-config", "project-lifecycle", "cms"]
     }
   ]
 }

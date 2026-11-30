@@ -40,3 +40,4 @@ You are tasked with updating an Xperience by Kentico project to a newer version.
 
 - Verify the result (build, tests if present).
 - Summarize what was updated and which release-note items required action.
+- If the update path includes security advisories, recommend the `security-advisory-review` skill for the post-update security actions they require.
