@@ -86,7 +86,7 @@ The main content-modeling guide. Follow in order for a full model.
   - When to read: sharing a set of fields across multiple types.
 - **Field editor**: <https://docs.kentico.com/documentation/developers-and-admins/customization/field-editor>
   - When to read: understanding fields = name + data type + form component.
-- **Data type management**: <https://docs.kentico.com/documentation/developers-and-admins/customization/field-editor/data-type-management>
+- **Data types**: <https://docs.kentico.com/documentation/developers-and-admins/customization/field-editor/data-types>
   - When to read: choosing a field's data type.
 - **Admin UI form components (reference)**: <https://docs.kentico.com/documentation/developers-and-admins/customization/extend-the-administration-interface/ui-form-components/reference-admin-ui-form-components>
   - When to read: assigning form components to fields — authoritative names of components and their matching data types.
