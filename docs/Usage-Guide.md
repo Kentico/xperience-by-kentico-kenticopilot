@@ -16,7 +16,7 @@ Plugins are installed independently. Select and install those suitable for your 
 | [`kentico-digital-experience`](../plugins/kentico-digital-experience/README.md) | Extend Xperience digital experience workflows with custom components, such as Automation actions that add custom step types to the Automation Builder |
 | [`kentico-web-development`](../plugins/kentico-web-development/README.md) | Build Xperience websites with AI assistance. Model content from designs, build Page Builder widgets and templates, write content retrieval code, and validate the result against the original design |
 | [`kentico-kx13-migration`](../plugins/kentico-kx13-migration/README.md) | Migrate Kentico Xperience 13 projects to Xperience by Kentico by auditing the source content model, driving the Migration Tool, and porting live-site code |
-| [`kentico-project-lifecycle`](../plugins/kentico-project-lifecycle/README.md) | Manage Xperience by Kentico project lifecycle. Update Xperience projects to a target version and generate deployment-scoped CI/CD repository.config filters from selected pull requests or commits |
+| [`kentico-project-lifecycle`](../plugins/kentico-project-lifecycle/README.md) | Manage Xperience by Kentico project lifecycle. Update Xperience projects to a target version, review security advisories to plan the actions an update requires, and generate deployment-scoped CI/CD repository.config filters from selected pull requests or commits |
 
 ## Check the usage requirements
 
